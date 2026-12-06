@@ -1,0 +1,56 @@
+[
+  {
+    "label": "Monetag Link 1",
+    "url": "https://uplcm.com/4/7831520",
+    "type": "unclassified",
+    "campaign": "Campaign 1"
+  },
+  {
+    "label": "Monetag Link 2",
+    "url": "https://uplcm.com/4/12432567",
+    "type": "unclassified",
+    "campaign": "Campaign 2"
+  },
+  {
+    "label": "Monetag Link 3",
+    "url": "https://uplcm.com/4/12432565",
+    "type": "unclassified",
+    "campaign": "Campaign 3"
+  },
+  {
+    "label": "Adsterra Adult 1",
+    "url": "https://auctionr.org/4/ccdea4226fe40145d35e4064caf97f15",
+    "type": "adult",
+    "campaign": "Campaign 4"
+  },
+  {
+    "label": "Adsterra Adult 2",
+    "url": "https://auctionr.org/4/2e9ccf07a0841c974f7d4724bc77d761",
+    "type": "adult",
+    "campaign": "Campaign 5"
+  },
+  {
+    "label": "Adsterra Adult 3",
+    "url": "https://asiafilm.org/4/659bd50aa6c889aac1f4d671b4fe01b5",
+    "type": "adult",
+    "campaign": "Campaign 6"
+  },
+  {
+    "label": "Adsterra Adult 4",
+    "url": "https://asiafilm.org/4/17609f69a11a91469c7fd5e8840808cc",
+    "type": "adult",
+    "campaign": "Campaign 7"
+  },
+  {
+    "label": "Monetag General 1",
+    "url": "https://uplcm.com/4/12433023",
+    "type": "general",
+    "campaign": "Campaign 8"
+  },
+  {
+    "label": "Monetag General 2",
+    "url": "https://uplcm.com/4/12433024",
+    "type": "general",
+    "campaign": "Campaign 9"
+  }
+]

@@ -1,0 +1,26 @@
+name: Traffic Agent SEO Research
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 2 * * 1,3,5"
+
+permissions:
+  contents: read
+
+jobs:
+  seo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run ethical SEO keyword research
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: |
+          python traffic_agent_openrouter_v2.py seo "Beginner budgeting and personal finance basics for a United States audience. Create keyword themes, search intent, long-tail queries, page structure, title/meta ideas, and manual validation steps. Keep content educational, avoid personalized financial advice, and do not promise earnings or rankings."

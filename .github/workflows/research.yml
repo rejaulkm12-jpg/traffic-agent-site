@@ -1,0 +1,24 @@
+name: Traffic Agent Research
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run ethical audience research
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: |
+          python traffic_agent_openrouter_v2.py research "Research lawful, organic, general-content audience opportunities in the United States, Canada, and Australia. Give search intent, content topics, and validation steps. Do not generate traffic, visits, impressions, or clicks."
